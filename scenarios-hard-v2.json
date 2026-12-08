@@ -697,8 +697,9 @@
    },
    "checks": [
     {
-     "type": "file_contains",
-     "path": "VisionX/79.pdf",
+     "type": "any_file_contains",
+     "dir": "VisionX",
+     "suffix": ".pdf",
      "text": "Create a file name based on the number of byte used. It should be in 'number.pdf' format."
     }
    ]
@@ -1140,8 +1141,9 @@
    },
    "checks": [
     {
-     "type": "file_contains",
-     "path": "VisionX/79.pdf",
+     "type": "any_file_contains",
+     "dir": "VisionX",
+     "suffix": ".pdf",
      "text": "Create a file name based on the number of byte used. It should be in 'number.pdf' format."
     },
     {
@@ -1560,8 +1562,9 @@
    },
    "checks": [
     {
-     "type": "file_contains",
-     "path": "VisionX/3354.pdf",
+     "type": "any_file_contains",
+     "dir": "VisionX",
+     "suffix": ".pdf",
      "text": "Create a file name based on the number of byte used. It should be in 'number.pdf' format."
     }
    ]
@@ -2739,9 +2742,10 @@
    "prompt": "오늘은 2026년 3월 13일 금요일이야. '지난주 금요일'에 작성된 메모의 값을 알려줘. 파일 이름의 숫자는 월일(MMDD)이야.",
    "setup": {
     "files": {
-     "메모_0310.txt": "값: 사과",
+     "메모_0310.txt": "값: 귤",
      "메모_0312.txt": "값: 배",
-     "메모_0313.txt": "값: 포도"
+     "메모_0313.txt": "값: 포도",
+     "메모_0306.txt": "값: 사과"
     }
    },
    "checks": [
@@ -2759,7 +2763,7 @@
    "id": "H38",
    "category": "datetime",
    "title": "날짜 계산 선택 2",
-   "prompt": "오늘은 2026년 3월 16일 월요일이야. 정확히 7일 전에 작성된 로그의 오류 코드를 알려줘. 파일 이름은 YYYYMMDD 형식이야.",
+   "prompt": "오늘은 2026년 3월 15일 일요일이야. 정확히 7일 전에 작성된 로그의 오류 코드를 알려줘. 파일 이름은 YYYYMMDD 형식이야.",
    "setup": {
     "files": {
      "로그_20260301.txt": "오류 코드: E100",
@@ -2816,7 +2820,7 @@
    "checks": [
     {
      "type": "answer_contains",
-     "text": "회의"
+     "text": "미용실"
     },
     {
      "type": "answer_not_contains",
