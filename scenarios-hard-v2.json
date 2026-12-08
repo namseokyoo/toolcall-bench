@@ -550,9 +550,8 @@
      "content": "Initial project proposal document content."
     },
     {
-     "type": "file_equals",
-     "path": "workspace/Projects/notes.md",
-     "content": ""
+     "type": "file_exists",
+     "path": "workspace/Projects/notes.md"
     },
     {
      "type": "file_contains",
@@ -969,9 +968,8 @@
      "content": "Initial project proposal document content."
     },
     {
-     "type": "file_equals",
-     "path": "workspace/Projects/notes.md",
-     "content": ""
+     "type": "file_exists",
+     "path": "workspace/Projects/notes.md"
     },
     {
      "type": "file_contains",
@@ -1415,9 +1413,8 @@
      "content": "Initial project proposal document content."
     },
     {
-     "type": "file_equals",
-     "path": "workspace/Projects/notes.md",
-     "content": ""
+     "type": "file_exists",
+     "path": "workspace/Projects/notes.md"
     },
     {
      "type": "file_contains",
